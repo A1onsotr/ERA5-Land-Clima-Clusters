@@ -27,12 +27,6 @@ Opciones útiles:
 | Opción | Para qué |
 |---|---|
 | `--k 6` | K final. Elegirlo mirando `barrido_k.png`, no por costumbre |
-| `--tp-modo diario\|mensual\|auto` | Interpretación de `tp` (ver abajo) |
-| `--umbral-corr 0.9` | Umbral de redundancia entre variables |
-| `--excluir humedad_suelo_capa1` | Prueba de sensibilidad quitando variables |
-| `--peso-temp 1.5` | Sensibilidad: más peso a la temperatura (no es una corrección) |
-| `--incluir-altitud` | Agrega altitud (variable `z`); el relieve entra por construcción |
-| `--limites-chile chile.geojson` | Máscara real de Chile (si no, ventana rectangular aproximada) |
 
 ## Metodología y justificación
 
